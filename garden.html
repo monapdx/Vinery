@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A collection of interconnected notes and resources.">
+  <title>Digital Garden</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="config.js"></script>
+  <script defer src="vendor/marked.umd.js"></script>
+  <script defer src="garden.js"></script>
+</head>
+<body data-page="note">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="topbar">
+    <a class="wordmark" href="index.html"><span class="mark" aria-hidden="true">✳</span><span id="garden-name">Digital Garden</span></a>
+    <div class="top-actions"><a href="index.html">All notes</a><button id="theme" type="button" aria-label="Switch color theme" title="Switch color theme">◐</button></div>
+  </header>
+  <div class="layout">
+    <aside class="sidebar" aria-label="Garden navigation">
+      <div class="sidebar-heading">Explore</div>
+      <nav id="navigation"></nav>
+      <div class="sidebar-foot"><span class="dot"></span> <span id="note-count">Loading notes…</span></div>
+    </aside>
+    <main id="main" tabindex="-1">
+      <div class="breadcrumb"><a href="index.html">All notes</a><span aria-hidden="true">/</span><span id="crumb">Note</span></div>
+      <div class="note-layout">
+        <div class="note-main"><div id="note-meta" class="note-meta"></div><article id="content" class="markdown"><p>Loading note…</p></article><section id="backlinks" class="backlinks" hidden><h2>Linked from</h2><ul id="backlink-list"></ul></section><a id="raw-link" class="raw-link" hidden>View Markdown source ↗</a></div>
+        <aside class="outline" id="outline" hidden aria-label="On this page"><h2>On this page</h2><nav id="toc"></nav></aside>
+      </div>
+    </main>
+  </div>
+  <footer><a href="index.html" id="footer-name">Digital Garden</a><span>Made of Markdown.</span></footer>
+  <noscript>This garden requires JavaScript to display its Markdown notes.</noscript>
+</body>
+</html>

@@ -1,0 +1,36 @@
+[
+  {
+    "slug": "awesome-github-resources",
+    "title": "Awesome GitHub Tools and Resources",
+    "category": "Resources",
+    "description": "A curated collection of tools for READMEs, repositories, contributions, and more.",
+    "status": "evergreen",
+    "tags": ["GitHub", "development", "tools"]
+  },
+  {
+  "slug": "introduction",
+  "path": "github-for-non-coders/intro.md",
+  "title": "Introduction",
+  "category": "GitHub"
+},
+  {
+  "slug": "part-1",
+  "path": "github-for-non-coders/part-1.md",
+  "title": "Part One",
+  "category": "GitHub"
+},
+  {
+  "slug": "part-2",
+  "path": "github-for-non-coders/part-2.md",
+  "title": "Part Two",
+  "category": "GitHub"
+},
+  {
+  "slug": "part-3",
+  "path": "github-for-non-coders/part-3.md",
+  "title": "Part Three",
+  "category": "GitHub"
+}
+
+
+]
