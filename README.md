@@ -2,7 +2,7 @@
 
 <img src="assets/banner.svg">
 
-<img align="left" src="https://raw.githubusercontent.com/monapdx/Vinery/refs/heads/main/assets/basil.gif" height="100">A lightweight, static Markdown-powered garden. No package installation, framework, API token, build process or backend needed. Marked 17.0.5 is included locally under its MIT license. The source notes remain editable Markdown.
+<img align="left" src="https://raw.githubusercontent.com/monapdx/Vinery/refs/heads/main/assets/basil.gif" height="50">A lightweight, static Markdown-powered garden. No package installation, framework, API token, build process or backend needed. Marked 17.0.5 is included locally under its MIT license. The source notes remain editable Markdown.
 <br clear="left">
 ## 𝐏𝐑𝐄𝐕𝐈𝐄𝐖 𝐎𝐍 𝐖𝐈𝐍𝐃𝐎𝐖𝐒
 
@@ -62,11 +62,9 @@ the manifest.
 - Heading link in same note: `[A heading](#a-heading)`
 - External links: regular Markdown syntax.
 
-Wikilinks resolve to notes in the manifest; unresolved ones appear underlined
-without a clickable destination. Incoming links appear in a note's Linked from
-section. Relative image and non-note links resolve from the notes/ directory.
-For example, put a photo in assets/ and link with `![Photo](../assets/photo.jpg)`.
-
+<img align="left" src="https://raw.githubusercontent.com/monapdx/Vinery/refs/heads/main/assets/bamboo.gif" height="100">Wikilinks resolve to notes in the manifest; unresolved ones appear underlined
+without a clickable destination. Incoming links appear in a note's Linked from section. Relative image and non-note links resolve from the notes/ directory. For example, put a photo in assets/ and link with `![Photo](../assets/photo.jpg)`.
+<br clear="left">
 <img align="right" src="https://raw.githubusercontent.com/monapdx/Vinery/refs/heads/main/assets/tulips.gif" height="100"> Markdown headings get generated anchor IDs. Standard GitHub-flavored syntax
 such as tables, fenced code, strikethrough and task lists is supported. Raw HTML is displayed literally for safety; YAML frontmatter, Obsidian embeds and callouts are not supported. The renderer is designed for trusted personal Markdown, not as a general-purpose HTML sanitizer.
 <br clear="left">
