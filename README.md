@@ -43,13 +43,14 @@ Then add an entry to the JSON array in `notes.json` (include a comma between ent
       "tags": ["ideas"]
     }
 
-The slug must match the Markdown filename without .md; use letters, numbers,
-hyphens and underscores. Keep it unique. Only slug and title are required.
-Categories, sidebar, and search are generated from the manifest. Search includes
-note text; it is fetched on demand. Status is optional; suggested values are
-seedling, budding, and evergreen. No HTML changes are needed when adding notes.
-The JSON manifest is intentionally manual so you control which notes are listed.
-Do not publish private Markdown to a public repository, even if absent from
+- The slug must match the Markdown filename without .md; use letters, numbers,
+hyphens and underscores. Keep it unique.
+- Only slug and title are required.
+- Categories, sidebar, and search are generated from the manifest.
+- Search includes note text; it is fetched on demand.
+- Status is optional; suggested values are seedling, budding, and evergreen.
+- No HTML changes are needed when adding notes. The JSON manifest is intentionally manual so you control which notes are listed.
+- Do not publish private Markdown to a public repository, even if absent from
 the manifest.
 
 ## 𝐋𝐈𝐍𝐊 𝐓𝐎 𝐎𝐓𝐇𝐄𝐑 𝐍𝐎𝐓𝐄𝐒
