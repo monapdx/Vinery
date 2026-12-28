@@ -62,10 +62,10 @@ the manifest.
 - Heading link in same note: `[A heading](#a-heading)`
 - External links: regular Markdown syntax.
 
-<img align="left" src="https://raw.githubusercontent.com/monapdx/Vinery/refs/heads/main/assets/bamboo.gif" height="100">Wikilinks resolve to notes in the manifest; unresolved ones appear underlined
+<img align="left" src="https://raw.githubusercontent.com/monapdx/Vinery/refs/heads/main/assets/bamboo.gif" height="70">Wikilinks resolve to notes in the manifest; unresolved ones appear underlined
 without a clickable destination. Incoming links appear in a note's Linked from section. Relative image and non-note links resolve from the notes/ directory. For example, put a photo in assets/ and link with `![Photo](../assets/photo.jpg)`.
 <br clear="left">
-<img align="right" src="https://raw.githubusercontent.com/monapdx/Vinery/refs/heads/main/assets/tulips.gif" height="100"> Markdown headings get generated anchor IDs. Standard GitHub-flavored syntax
+<img align="right" src="https://raw.githubusercontent.com/monapdx/Vinery/refs/heads/main/assets/tulips.gif" height="70"> Markdown headings get generated anchor IDs. Standard GitHub-flavored syntax
 such as tables, fenced code, strikethrough and task lists is supported. Raw HTML is displayed literally for safety; YAML frontmatter, Obsidian embeds and callouts are not supported. The renderer is designed for trusted personal Markdown, not as a general-purpose HTML sanitizer.
 <br clear="left">
 
