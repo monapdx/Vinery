@@ -2,8 +2,8 @@
 
 <img src="assets/banner.svg">
 
-<img src="https://raw.githubusercontent.com/monapdx/Vinery/refs/heads/main/assets/tulips.gif" height="50"> 𝐴 𝑙𝑖𝑔ℎ𝑡𝑤𝑒𝑖𝑔ℎ𝑡, 𝑠𝑡𝑎𝑡𝑖𝑐 𝑀𝑎𝑟𝑘𝑑𝑜𝑤𝑛-𝑝𝑜𝑤𝑒𝑟𝑒𝑑 𝑔𝑎𝑟𝑑𝑒𝑛. 𝑁𝑜 𝑝𝑎𝑐𝑘𝑎𝑔𝑒 𝑖𝑛𝑠𝑡𝑎𝑙𝑙𝑎𝑡𝑖𝑜𝑛, 𝑓𝑟𝑎𝑚𝑒𝑤𝑜𝑟𝑘, 𝐴𝑃𝐼 𝑡𝑜𝑘𝑒𝑛, 𝑏𝑢𝑖𝑙𝑑 𝑝𝑟𝑜𝑐𝑒𝑠𝑠 𝑜𝑟 𝑏𝑎𝑐𝑘𝑒𝑛𝑑 𝑛𝑒𝑒𝑑𝑒𝑑. 𝑀𝑎𝑟𝑘𝑒𝑑 17.0.5 𝑖𝑠 𝑖𝑛𝑐𝑙𝑢𝑑𝑒𝑑 𝑙𝑜𝑐𝑎𝑙𝑙𝑦 𝑢𝑛𝑑𝑒𝑟 𝑖𝑡𝑠 𝑀𝐼𝑇 𝑙𝑖𝑐𝑒𝑛𝑠𝑒. 𝑇ℎ𝑒 𝑠𝑜𝑢𝑟𝑐𝑒 𝑛𝑜𝑡𝑒𝑠 𝑟𝑒𝑚𝑎𝑖𝑛 𝑒𝑑𝑖𝑡𝑎𝑏𝑙𝑒 𝑀𝑎𝑟𝑘𝑑𝑜𝑤𝑛.
-
+<img align="left" src="https://raw.githubusercontent.com/monapdx/Vinery/refs/heads/main/assets/basil.gif" height="100">A lightweight, static Markdown-powered garden. No package installation, framework, API token, build process or backend needed. Marked 17.0.5 is included locally under its MIT license. The source notes remain editable Markdown.
+<br clear="left">
 ## 𝐏𝐑𝐄𝐕𝐈𝐄𝐖 𝐎𝐍 𝐖𝐈𝐍𝐃𝐎𝐖𝐒
 
 Extract the ZIP. Open a terminal from the extracted `digital-garden` folder and run:
@@ -67,11 +67,9 @@ without a clickable destination. Incoming links appear in a note's Linked from
 section. Relative image and non-note links resolve from the notes/ directory.
 For example, put a photo in assets/ and link with `![Photo](../assets/photo.jpg)`.
 
-Markdown headings get generated anchor IDs. Standard GitHub-flavored syntax
-such as tables, fenced code, strikethrough and task lists is supported.
-Raw HTML is displayed literally for safety; YAML frontmatter, Obsidian embeds
-and callouts are not supported. The renderer is designed for trusted personal
-Markdown, not as a general-purpose HTML sanitizer.
+<img align="right" src="https://raw.githubusercontent.com/monapdx/Vinery/refs/heads/main/assets/tulips.gif" height="100"> Markdown headings get generated anchor IDs. Standard GitHub-flavored syntax
+such as tables, fenced code, strikethrough and task lists is supported. Raw HTML is displayed literally for safety; YAML frontmatter, Obsidian embeds and callouts are not supported. The renderer is designed for trusted personal Markdown, not as a general-purpose HTML sanitizer.
+<br clear="left">
 
 ## 𝐂𝐔𝐒𝐓𝐎𝐌𝐈𝐙𝐄
 
