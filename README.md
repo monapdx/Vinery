@@ -1,4 +1,4 @@
-# Digital Garden
+# 𝐃𝐈𝐆𝐈𝐓𝐀𝐋 𝐆𝐀𝐑𝐃𝐄𝐍
 
 <img src="assets/banner.svg">
 
@@ -6,7 +6,7 @@ A lightweight, static Markdown-powered garden. No package installation, framewor
 API token, build process or backend needed. Marked 17.0.5 is included locally under
 its MIT license. The source notes remain editable Markdown.
 
-## Preview on Windows
+## 𝐏𝐑𝐄𝐕𝐈𝐄𝐖 𝐎𝐍 𝐖𝐈𝐍𝐃𝐎𝐖𝐒
 
 Extract the ZIP. Open a terminal from the extracted `digital-garden` folder and run:
 
@@ -17,7 +17,7 @@ Open http://localhost:8000 in your browser. Press Ctrl+C to stop the server.
 Opening the HTML directly with File Explorer is not supported: browsers block
 local fetch requests.
 
-## Publish to GitHub Pages
+## 𝐏𝐔𝐁𝐋𝐈𝐒𝐇 𝐓𝐎 𝐆𝐈𝐓𝐇𝐔𝐁 𝐏𝐀𝐆𝐄𝐒
 
 1. Create a GitHub repository and copy the **contents** of this folder (including
    `.nojekyll`, `vendor/`, and `notes/`) into its root.
@@ -26,7 +26,7 @@ local fetch requests.
    branch (usually main) and / (root). Save.
 4. Visit the Pages URL GitHub provides after deployment.
 
-## Add a new note
+## 𝐀𝐃𝐃 𝐍𝐄𝐖 𝐍𝐎𝐓𝐄𝐒
 
 Create a file such as `notes/my-new-note.md`:
 
@@ -54,7 +54,7 @@ The JSON manifest is intentionally manual so you control which notes are listed.
 Do not publish private Markdown to a public repository, even if absent from
 the manifest.
 
-## Link notes
+## 𝐋𝐈𝐍𝐊 𝐓𝐎 𝐎𝐓𝐇𝐄𝐑 𝐍𝐎𝐓𝐄𝐒
 
 - Wikilink: `[[my-new-note]]`
 - Aliased wikilink: `[[my-new-note|My idea]]`
@@ -74,7 +74,7 @@ Raw HTML is displayed literally for safety; YAML frontmatter, Obsidian embeds
 and callouts are not supported. The renderer is designed for trusted personal
 Markdown, not as a general-purpose HTML sanitizer.
 
-## Customize
+## 𝐂𝐔𝐒𝐓𝐎𝐌𝐈𝐙𝐄
 
 - `config.js`: garden name, description, status visibility.
 - `style.css`: colors, typography, dimensions, and responsive layouts.
@@ -89,7 +89,7 @@ The included GitHub resource list is the supplied document with the filename
 normalized and a dangling Contents entry for "Link Check Notes" removed; no
 resource links or descriptions were changed. Start here is an editable sample.
 
-## Trade-offs
+## 𝐓𝐑𝐀𝐃𝐄 𝐎𝐅𝐅𝐒
 
 All content is rendered with JavaScript, so search-engine indexing and social
 previews may be less reliable than a pre-generated static HTML site. The index
