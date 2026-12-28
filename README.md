@@ -1,5 +1,7 @@
 # Digital Garden
 
+<img src="assets/banner.svg">
+
 A lightweight, static Markdown-powered garden. No package installation, framework,
 API token, build process or backend needed. Marked 17.0.5 is included locally under
 its MIT license. The source notes remain editable Markdown.
